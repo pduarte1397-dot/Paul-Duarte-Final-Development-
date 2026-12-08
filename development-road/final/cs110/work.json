@@ -97,8 +97,8 @@
     "evidence": {},
     "dailyDraft": {
       "meeting": "CS110-2026-12-08",
-      "worked": "Today we had some trouble",
-      "next": "",
+      "worked": "Today we had some trouble our game was not downloading and it wasn't working.",
+      "next": "I will play the game once the game is finished.",
       "blocker": "",
       "evidence": ""
     },
@@ -276,6 +276,22 @@
         "revision": 1,
         "worked": "Me and Mio finished the art for the furniture and uploaded it to our GitHub",
         "next": "I will wait until the build is done so I can play and test it and make notes on the game on how it will be better.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create a github to see how the game runs",
+            "due": "2026-11-20T13:19",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "Today we had some trouble our game was not downloading and it wasn't working.",
+        "next": "I will play the game once the game is finished.",
         "blocker": "",
         "evidence": "",
         "tasks": [
