@@ -156,10 +156,10 @@
         "done": true
       },
       "project-mark": {
-        "result": "",
-        "test": "",
+        "result": "Our team created an original logo and title design for our game, Tricky Emoji Blast. The logo represents the game's colorful and playful theme, combining emoji-inspired graphics with the idea of a character moving into a new house. The title is designed to make the game recognizable and memorable. We use the logo as part of our game's branding and promotional materials to give the project its own identity.",
+        "test": "Input: Place the Tricky Emoji Blast logo on the game's title screen and promotional materials.\n\nExpected: The logo should be clear, readable, and recognizable. The title should match the colorful cartoon style of the game.\n\nObserved: The logo provides a recognizable identity for the project and can be used on the title screen, promotional artwork, and other branding materials.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       }
     },
     "dailyDraft": {
