@@ -121,9 +121,9 @@
       },
       "tests": {
         "result": "The game uses testing to check that its main features work correctly. This includes completing emoji puzzle levels, earning coins, unlocking new rooms, and purchasing furniture. Tests can check that players receive the correct coin rewards, cannot purchase furniture they cannot afford, and unlock the correct parts of the house after completing levels. The goal is to make sure updates do not break features that previously worked.",
-        "test": "",
+        "test": "Test 1 – Normal: Complete an emoji puzzle level. Expected: The player wins the level and receives coins. Observed: The game should award the correct coins.\n\nTest 2 – Boundary: Try purchasing furniture when the player has exactly enough coins. Expected: The purchase succeeds and the coin balance becomes zero. Observed: The purchase should work without errors.\n\nTest 3 – Failure: Try purchasing furniture without enough coins. Expected: The purchase is rejected and the player's coins remain unchanged. Observed: The game should prevent the purchase.\n\nThese tests help identify problems with rewards, purchases, and progression.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "modular": {
         "result": "",
