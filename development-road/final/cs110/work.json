@@ -98,67 +98,67 @@
       "core": {
         "result": "Our team developed a working game using Unity. We collaborated on the game design, programming, and implementation of different features. The game allows players to interact with the environment, use the implemented mechanics, and play through the experience. We tested the game together, identified bugs, and made adjustments to improve gameplay.",
         "test": "Input: Player interacts with a game mechanic → Expected: The mechanic works as intended → Observed: The game responds correctly.",
-        "link": "",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "save": {
         "result": "Our team worked together to develop a game in Unity. The game saves important player progress so that it can be restored when the game is opened again. This helps players continue from where they left off instead of having to restart their progress. We tested the saving and loading features to make sure progress was handled correctly.",
         "test": "Input: Play the game and make progress → Expected: Progress is saved → Observed: The game stores the player's progress.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "branch": {
         "result": "Our game has different progression outcomes based on the player's actions and progress. Players can purchase furniture for their house using the in-game buttons. The intended progression system gives players style points when they purchase furniture. Once they earn enough style points, they can unlock additional rooms and continue decorating their house. If they do not have enough points, the next room remains locked. This creates two possible outcomes depending on the player's progress.",
         "test": "Input: Player has enough style points → Expected: The next room unlocks → Observed: This progression feature needed further testing.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "access": {
         "result": "The game has accessible controls that allow players to interact with the menus, buttons, and minigames. The interface uses clear text, readable colors, and visible feedback when players select buttons or complete actions. Players can understand how to play the emoji puzzle levels and navigate through the house-design features. We aim to make the game easy to understand and accessible to different players.",
         "test": "Input: Use the mouse or keyboard to select menu buttons and interact with the minigames. Expected: Buttons should respond correctly, instructions should be easy to read, and players should receive clear feedback when completing an action. Observed: The interface responds to player selections, and the menus and game instructions help players understand what to do. We can improve accessibility further by making button feedback and text contrast clearer.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "tests": {
         "result": "The game uses testing to check that its main features work correctly. This includes completing emoji puzzle levels, earning coins, unlocking new rooms, and purchasing furniture. Tests can check that players receive the correct coin rewards, cannot purchase furniture they cannot afford, and unlock the correct parts of the house after completing levels. The goal is to make sure updates do not break features that previously worked.",
         "test": "Test 1 – Normal: Complete an emoji puzzle level. Expected: The player wins the level and receives coins. Observed: The game should award the correct coins.\n\nTest 2 – Boundary: Try purchasing furniture when the player has exactly enough coins. Expected: The purchase succeeds and the coin balance becomes zero. Observed: The purchase should work without errors.\n\nTest 3 – Failure: Try purchasing furniture without enough coins. Expected: The purchase is rejected and the player's coins remain unchanged. Observed: The game should prevent the purchase.\n\nThese tests help identify problems with rewards, purchases, and progression.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "modular": {
         "result": "The game is organized into different systems, with each system having its own responsibility. The game has a level system for emoji minigames, a coin system for player rewards, an unlocking system for opening new rooms, and a furniture system for decorating the house. Keeping these systems separate makes the game easier to update and fix. For example, we can add new furniture without having to rewrite the minigame or coin systems.",
         "test": "Input: Complete an emoji puzzle level and earn coins.\n\nExpected: The level system recognizes the win, the coin system adds the reward, and the unlocking system checks whether a new room is available.\n\nObserved: Each system should complete its own task correctly without interfering with the other systems.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "external": {
         "result": "Our team shared the game with outside play testers to get feedback on how enjoyable and easy the game was to understand. Testers were asked to try the emoji minigames, earn coins, unlock parts of the house, and explore the furniture features. We used their feedback to identify problems with gameplay, controls, and the user interface. Our goal was to improve the game based on what players experienced.",
         "test": "Input: Ask three different testers to play the game and complete an emoji puzzle level.\n\nExpected: Testers should understand the instructions, complete the minigame, earn coins, and understand how to unlock and decorate the house.\n\nObserved: Record each tester's feedback, identify any problems they experienced, make improvements, and ask them to test the updated version again. Check whether the changes made the game easier and more enjoyable to play.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "levels": {
         "result": "Our game includes three different gameplay scenarios that use shared systems such as coins, level progression, and rewards. The first scenario is an emoji solitaire minigame where players solve puzzles. The second scenario is a block puzzle minigame where players fit blocks together to complete challenges. The third scenario focuses on decorating the house, where players use earned coins to purchase furniture and improve their rooms. Each scenario provides a different experience while connecting to the same overall game progression.",
         "test": "Test 1 – Emoji Solitaire: Input: Complete an emoji solitaire level. Expected: The player completes the puzzle and earns coins. Observed: The game should recognize the completed level and reward the player.\n\nTest 2 – Block Puzzle: Input: Complete a block puzzle challenge. Expected: The player receives a reward and progresses through the game. Observed: The game should register the completed challenge.\n\nTest 3 – House Decorating: Input: Use earned coins to purchase furniture. Expected: The furniture becomes available in the house and the coin balance updates. Observed: The furniture should appear in the selected room and the coins should be deducted correctly.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "tshirt": {
         "result": "Our team created original merchandise designs based on our game, Tricky Emoji Blast. The designs use the game's title, colorful emoji graphics, and cartoon-style artwork to represent the game's theme. We adapted our game branding into merchandise to make the project recognizable outside of the game. The merchandise helps promote our project and gives players something fun connected to the game.",
         "test": "Input: Place the Tricky Emoji Blast design onto merchandise, including a T-shirt mockup.\n\nExpected: The logo, colors, and graphics should be clear, readable, and properly positioned on the merchandise.\n\nObserved: The design can be viewed as merchandise and represents the game's branding. The final mockup shows how the artwork would look on a real product.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "ai-promo": {
         "result": "Our team used AI image generation to create promotional artwork for Tricky Emoji Blast. The illustration represents our game's concept of a character moving into a new house and completing emoji puzzle challenges to unlock and decorate different rooms. We used a colorful cartoon style to make the artwork attractive and recognizable. The generated artwork can be used for promotional materials, logos, and merchandise. It is concept artwork and does not represent actual gameplay.",
         "test": "Input: Enter a prompt describing Tricky Emoji Blast, including the character moving into a new house, colorful emojis, and a cartoon game style.\n\nExpected: The AI should generate an illustration that represents the game's theme and includes recognizable elements from the project.\n\nObserved: The generated artwork provides a visual representation of our game concept. We reviewed the result to make sure it matched our branding and could be used for promotional purposes.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       },
       "project-mark": {
         "result": "Our team created an original logo and title design for our game, Tricky Emoji Blast. The logo represents the game's colorful and playful theme, combining emoji-inspired graphics with the idea of a character moving into a new house. The title is designed to make the game recognizable and memorable. We use the logo as part of our game's branding and promotional materials to give the project its own identity.",
         "test": "Input: Place the Tricky Emoji Blast logo on the game's title screen and promotional materials.\n\nExpected: The logo should be clear, readable, and recognizable. The title should match the colorful cartoon style of the game.\n\nObserved: The logo provides a recognizable identity for the project and can be used on the title screen, promotional artwork, and other branding materials.",
-        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "link": "https://github.com/pduarte1397-dot/Paul-Duarte-Final-Development-",
         "done": true
       }
     },
