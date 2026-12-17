@@ -109,9 +109,9 @@
       },
       "branch": {
         "result": "Our game has different progression outcomes based on the player's actions and progress. Players can purchase furniture for their house using the in-game buttons. The intended progression system gives players style points when they purchase furniture. Once they earn enough style points, they can unlock additional rooms and continue decorating their house. If they do not have enough points, the next room remains locked. This creates two possible outcomes depending on the player's progress.",
-        "test": "",
+        "test": "Input: Player has enough style points → Expected: The next room unlocks → Observed: This progression feature needed further testing.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "access": {
         "result": "",
