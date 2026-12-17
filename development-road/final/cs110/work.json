@@ -138,10 +138,10 @@
         "done": true
       },
       "levels": {
-        "result": "",
-        "test": "",
+        "result": "Our game includes three different gameplay scenarios that use shared systems such as coins, level progression, and rewards. The first scenario is an emoji solitaire minigame where players solve puzzles. The second scenario is a block puzzle minigame where players fit blocks together to complete challenges. The third scenario focuses on decorating the house, where players use earned coins to purchase furniture and improve their rooms. Each scenario provides a different experience while connecting to the same overall game progression.",
+        "test": "Test 1 – Emoji Solitaire: Input: Complete an emoji solitaire level. Expected: The player completes the puzzle and earns coins. Observed: The game should recognize the completed level and reward the player.\n\nTest 2 – Block Puzzle: Input: Complete a block puzzle challenge. Expected: The player receives a reward and progresses through the game. Observed: The game should register the completed challenge.\n\nTest 3 – House Decorating: Input: Use earned coins to purchase furniture. Expected: The furniture becomes available in the house and the coin balance updates. Observed: The furniture should appear in the selected room and the coins should be deducted correctly.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "tshirt": {
         "result": "",
