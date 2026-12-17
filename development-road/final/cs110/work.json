@@ -103,9 +103,9 @@
       },
       "save": {
         "result": "Our team worked together to develop a game in Unity. The game saves important player progress so that it can be restored when the game is opened again. This helps players continue from where they left off instead of having to restart their progress. We tested the saving and loading features to make sure progress was handled correctly.",
-        "test": "",
+        "test": "Input: Play the game and make progress → Expected: Progress is saved → Observed: The game stores the player's progress.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "branch": {
         "result": "",
