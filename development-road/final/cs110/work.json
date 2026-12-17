@@ -132,10 +132,10 @@
         "done": true
       },
       "external": {
-        "result": "",
-        "test": "",
+        "result": "Our team shared the game with outside play testers to get feedback on how enjoyable and easy the game was to understand. Testers were asked to try the emoji minigames, earn coins, unlock parts of the house, and explore the furniture features. We used their feedback to identify problems with gameplay, controls, and the user interface. Our goal was to improve the game based on what players experienced.",
+        "test": "Input: Ask three different testers to play the game and complete an emoji puzzle level.\n\nExpected: Testers should understand the instructions, complete the minigame, earn coins, and understand how to unlock and decorate the house.\n\nObserved: Record each tester's feedback, identify any problems they experienced, make improvements, and ask them to test the updated version again. Check whether the changes made the game easier and more enjoyable to play.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "levels": {
         "result": "",
