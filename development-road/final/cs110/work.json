@@ -114,13 +114,13 @@
         "done": true
       },
       "access": {
-        "result": "",
-        "test": "",
+        "result": "The game has accessible controls that allow players to interact with the menus, buttons, and minigames. The interface uses clear text, readable colors, and visible feedback when players select buttons or complete actions. Players can understand how to play the emoji puzzle levels and navigate through the house-design features. We aim to make the game easy to understand and accessible to different players.",
+        "test": "Input: Use the mouse or keyboard to select menu buttons and interact with the minigames. Expected: Buttons should respond correctly, instructions should be easy to read, and players should receive clear feedback when completing an action. Observed: The interface responds to player selections, and the menus and game instructions help players understand what to do. We can improve accessibility further by making button feedback and text contrast clearer.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "tests": {
-        "result": "",
+        "result": "The game uses testing to check that its main features work correctly. This includes completing emoji puzzle levels, earning coins, unlocking new rooms, and purchasing furniture. Tests can check that players receive the correct coin rewards, cannot purchase furniture they cannot afford, and unlock the correct parts of the house after completing levels. The goal is to make sure updates do not break features that previously worked.",
         "test": "",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
         "done": false
