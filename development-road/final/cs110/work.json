@@ -126,10 +126,10 @@
         "done": true
       },
       "modular": {
-        "result": "",
-        "test": "",
+        "result": "The game is organized into different systems, with each system having its own responsibility. The game has a level system for emoji minigames, a coin system for player rewards, an unlocking system for opening new rooms, and a furniture system for decorating the house. Keeping these systems separate makes the game easier to update and fix. For example, we can add new furniture without having to rewrite the minigame or coin systems.",
+        "test": "Input: Complete an emoji puzzle level and earn coins.\n\nExpected: The level system recognizes the win, the coin system adds the reward, and the unlocking system checks whether a new room is available.\n\nObserved: Each system should complete its own task correctly without interfering with the other systems.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "external": {
         "result": "",
