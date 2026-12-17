@@ -164,8 +164,8 @@
     },
     "dailyDraft": {
       "meeting": "CS110-2026-12-17",
-      "worked": "Today I worked on the",
-      "next": "",
+      "worked": "Today I worked on the report. On what we had to do for all the work we did this whole project.",
+      "next": "Nothing my job is fully done and now I will submit this assignment.",
       "blocker": "",
       "evidence": ""
     },
@@ -375,6 +375,22 @@
         "revision": 1,
         "worked": "Today I finally was able to play the game. But it is not finished.",
         "next": "I will help with the full game being done.",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create a github to see how the game runs",
+            "due": "2026-11-20T13:19",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "revision": 1,
+        "worked": "Today I worked on the report. On what we had to do for all the work we did this whole project.",
+        "next": "Nothing my job is fully done and now I will submit this assignment.",
         "blocker": "",
         "evidence": "",
         "tasks": [
