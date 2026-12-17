@@ -144,16 +144,16 @@
         "done": true
       },
       "tshirt": {
-        "result": "",
-        "test": "",
+        "result": "Our team created original merchandise designs based on our game, Tricky Emoji Blast. The designs use the game's title, colorful emoji graphics, and cartoon-style artwork to represent the game's theme. We adapted our game branding into merchandise to make the project recognizable outside of the game. The merchandise helps promote our project and gives players something fun connected to the game.",
+        "test": "Input: Place the Tricky Emoji Blast design onto merchandise, including a T-shirt mockup.\n\nExpected: The logo, colors, and graphics should be clear, readable, and properly positioned on the merchandise.\n\nObserved: The design can be viewed as merchandise and represents the game's branding. The final mockup shows how the artwork would look on a real product.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "ai-promo": {
-        "result": "",
-        "test": "",
+        "result": "Our team used AI image generation to create promotional artwork for Tricky Emoji Blast. The illustration represents our game's concept of a character moving into a new house and completing emoji puzzle challenges to unlock and decorate different rooms. We used a colorful cartoon style to make the artwork attractive and recognizable. The generated artwork can be used for promotional materials, logos, and merchandise. It is concept artwork and does not represent actual gameplay.",
+        "test": "Input: Enter a prompt describing Tricky Emoji Blast, including the character moving into a new house, colorful emojis, and a cartoon game style.\n\nExpected: The AI should generate an illustration that represents the game's theme and includes recognizable elements from the project.\n\nObserved: The generated artwork provides a visual representation of our game concept. We reviewed the result to make sure it matched our branding and could be used for promotional purposes.",
         "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
-        "done": false
+        "done": true
       },
       "project-mark": {
         "result": "",
