@@ -97,8 +97,68 @@
     "evidence": {
       "core": {
         "result": "Our team developed a working game using Unity. We collaborated on the game design, programming, and implementation of different features. The game allows players to interact with the environment, use the implemented mechanics, and play through the experience. We tested the game together, identified bugs, and made adjustments to improve gameplay.",
+        "test": "Input: Player interacts with a game mechanic → Expected: The mechanic works as intended → Observed: The game responds correctly.",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": true
+      },
+      "save": {
+        "result": "Our team worked together to develop a game in Unity. The game saves important player progress so that it can be restored when the game is opened again. This helps players continue from where they left off instead of having to restart their progress. We tested the saving and loading features to make sure progress was handled correctly.",
         "test": "",
-        "link": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "branch": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "access": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "tests": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "modular": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "external": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "levels": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "tshirt": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "ai-promo": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
+        "done": false
+      },
+      "project-mark": {
+        "result": "",
+        "test": "",
+        "link": "https://github.com/pduarte1397-dot/Final-Development-Road-Project-Team-Work-",
         "done": false
       }
     },
